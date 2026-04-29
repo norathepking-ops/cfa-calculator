@@ -5,7 +5,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 // IMPORTANT: change `base` to '/<your-repo-name>/' if deploying to GitHub Pages
 // at https://<user>.github.io/<repo>/. Leave as './' for relative paths.
 export default defineConfig({
-  base: './',
+  base: '/cfa-calculator/',
   plugins: [
     react(),
     VitePWA({
